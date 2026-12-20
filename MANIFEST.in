@@ -1,0 +1,1 @@
+include CHANGELOG.md docs/topollama.svg test_topollama.py topollama

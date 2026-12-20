@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topollama"
+version = "0.1.0"
+description = "A live terminal monitor for Ollama models and Linux hardware"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ollama", "monitoring", "tui", "linux"]
+requires-python = ">=3.10"
+dependencies = ["textual>=8.2,<9"]
+
+[project.scripts]
+topollama = "topollama:main"
+
+[tool.setuptools]
+py-modules = ["topollama", "topollama_metrics"]
